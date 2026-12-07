@@ -1,0 +1,28 @@
+# Rust build artifacts
+/target/
+apps/client/src-tauri/target/
+apps/client/src-tauri/gen/schemas/
+
+# Node / Vite
+node_modules/
+apps/client/dist/
+
+# Desktop package (binários gerados)
+/dist-desktop/
+
+# Bancos SQLite locais e WAL
+*.db
+*.db-shm
+*.db-wal
+
+# Uploads de anexos em runtime
+uploads/
+
+# Logs
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

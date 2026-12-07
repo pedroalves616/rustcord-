@@ -1,0 +1,23 @@
+[package]
+name = "rustcord-storage"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+argon2.workspace = true
+hex.workspace = true
+password-hash.workspace = true
+rand_core.workspace = true
+rustcord-core.workspace = true
+rustcord-permissions.workspace = true
+rustcord-protocol.workspace = true
+rustcord-snowflake.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+sqlx.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tracing.workspace = true

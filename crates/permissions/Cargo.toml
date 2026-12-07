@@ -1,0 +1,10 @@
+[package]
+name = "rustcord-permissions"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+bitflags = { workspace = true }
+rustcord-snowflake = { workspace = true }
+serde = { workspace = true }

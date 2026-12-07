@@ -1,0 +1,14 @@
+[package]
+name = "rustcord-gateway"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+dashmap = { workspace = true }
+rustcord-protocol = { workspace = true }
+rustcord-snowflake = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }

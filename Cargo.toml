@@ -1,0 +1,46 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/snowflake",
+    "crates/permissions",
+    "crates/core",
+    "crates/protocol",
+    "crates/storage",
+    "crates/gateway",
+    "crates/voice",
+    "apps/server",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+authors = ["Rustcord Team"]
+
+[workspace.dependencies]
+argon2 = "0.5"
+axum = { version = "0.7", features = ["ws", "macros"] }
+base64 = "0.22"
+bitflags = { version = "2.6", features = ["serde"] }
+dashmap = "6.1"
+futures-util = "0.3"
+hex = "0.4"
+password-hash = { version = "0.5", features = ["std"] }
+rand_core = { version = "0.6", features = ["getrandom"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+sqlx = { version = "0.8", default-features = false, features = ["runtime-tokio", "sqlite"] }
+thiserror = "2.0"
+tokio = { version = "1.42", features = ["full"] }
+tower-http = { version = "0.6", features = ["cors", "trace"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+rustcord-snowflake = { path = "crates/snowflake" }
+rustcord-permissions = { path = "crates/permissions" }
+rustcord-core = { path = "crates/core" }
+rustcord-protocol = { path = "crates/protocol" }
+rustcord-storage = { path = "crates/storage" }
+rustcord-gateway = { path = "crates/gateway" }
+rustcord-voice = { path = "crates/voice" }
